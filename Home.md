@@ -1,1 +1,1 @@
-Welcome to the Git2Github-practice wiki!
+Git&&Github不完全指北
